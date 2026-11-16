@@ -33,6 +33,7 @@ I am a PhD researcher at CRAAM, Universidade Presbiteriana Mackenzie. My work co
 
 **Co-author**
 
+- **Long-term land observations reveal distinct daily patterns in potential gradient measurements** — J. Tacza, R. M. Romero, J. Arroyo, A. Buzas, & J. Bor, *Atmospheric Research*, 345, 109405 (February 2027 volume) · [10.1016/j.atmosres.2026.109405](https://doi.org/10.1016/j.atmosres.2026.109405)
 - **The May 2024 geospace superstorm and its impact on the Global Electric Circuit worldwide** — Tacza et al., *Journal of Space Weather and Space Climate* (2026) · [10.1051/swsc/2026029](https://doi.org/10.1051/swsc/2026029)
 - **Space weather impact of three solar flares observed by the POEMAS telescope at 45 and 90 GHz** — Valio et al., *Journal of Geophysical Research: Space Physics* (2025) · [10.1029/2025JA034611](https://doi.org/10.1029/2025JA034611)
 
@@ -60,6 +61,10 @@ I am a PhD researcher at CRAAM, Universidade Presbiteriana Mackenzie. My work co
 
 - **[Space Weather Peru](https://www.spaceweather-peru.org/)** — A Peruvian scientific community for research, training, collaboration, and outreach in space weather.
 
+## NASA Space Apps Challenge
+
+- **[M.A.P.S.](https://playmaps.online/)** — Participated with our team in the **NASA International Space Apps Challenge 2026**, presenting a web game for the **Space Mission Design Game** challenge. The team's project features four playable campaigns that teach how mission-design and operational decisions shape mission outcomes. [Watch our pitch](https://youtu.be/sPYXxM9DtTA).
+
 ## Research Software
 
 - **[Solar Flare Catalog Explorer](https://rudimirz.com/flares/)** — Interactive access to a long-term catalog of solar-flare events.
@@ -72,11 +77,11 @@ First-author manuscripts from my doctoral research, 2026 onward.
 - **P01** Submitted, January 2026 · Published, April 2026 · DOI: [10.1016/j.atmosres.2026.109002](https://doi.org/10.1016/j.atmosres.2026.109002)
 - **P02** Submitted, March 2026 · Published, June 2026 · DOI: [10.1016/j.atmosres.2026.109171](https://doi.org/10.1016/j.atmosres.2026.109171)
 - **P03** Submitted, June 2026 · Published, September 2026 · DOI: [10.1016/j.asr.2026.09.063](https://doi.org/10.1016/j.asr.2026.09.063)
-- **P04** To be submitted, October 2026
-- **P05** To be submitted, October 2026
-- **P06** To be submitted, October 2026
-- **P07** To be submitted, October 2026
-- **P08** To be submitted, November 2026
-- **P09** To be submitted, November 2026
+- **P04** Planned submission, November 2026
+- **P05** Planned submission, November 2026
+- **P06** Planned submission, December 2026
+- **P07** Planned submission, December 2026
+- **P08** Planned submission, January 2027
+- **P09** Planned submission, January 2027
 
 Publications, projects, and the broader research portfolio are indexed at **[Rudimirz.com](https://rudimirz.com)**.
