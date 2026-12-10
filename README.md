@@ -77,10 +77,10 @@ First-author manuscripts from my doctoral research, 2026 onward.
 - **P01** Submitted, January 2026 · Published, April 2026 · DOI: [10.1016/j.atmosres.2026.109002](https://doi.org/10.1016/j.atmosres.2026.109002)
 - **P02** Submitted, March 2026 · Published, June 2026 · DOI: [10.1016/j.atmosres.2026.109171](https://doi.org/10.1016/j.atmosres.2026.109171)
 - **P03** Submitted, June 2026 · Published, September 2026 · DOI: [10.1016/j.asr.2026.09.063](https://doi.org/10.1016/j.asr.2026.09.063)
-- **P04** Planned submission, November 2026
-- **P05** Planned submission, November 2026
-- **P06** Planned submission, December 2026
-- **P07** Planned submission, December 2026
+- **P04** Planned submission, December 2026
+- **P05** Planned submission, December 2026
+- **P06** Planned submission, January 2027
+- **P07** Planned submission, January 2027
 - **P08** Planned submission, January 2027
 - **P09** Planned submission, January 2027
 
